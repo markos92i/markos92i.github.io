@@ -4,7 +4,7 @@ title: Project Dark · Soporte / Support
 
 # Soporte de Project Dark
 
-¿Tienes un problema, una duda o una idea? Escríbenos a **[CORREO DE CONTACTO]**. Respondemos en un plazo de [N] días laborables.
+¿Tienes un problema, una duda o una idea? Escríbenos a **[CORREO DE CONTACTO]**. Respondemos en un plazo de 5 días laborables.
 
 Para ayudarte antes, indica el modelo de tu iPhone o iPad, la versión de iOS y la versión de la app (la ves en Ajustes › Información del sistema dentro de Project Dark).
 
@@ -32,7 +32,7 @@ Ninguno en servidores. Lo explicamos en la [Política de privacidad](https://mar
 
 # Project Dark Support
 
-Have a problem, a question or an idea? Email us at **[CONTACT EMAIL]**. We reply within [N] business days.
+Have a problem, a question or an idea? Email us at **[CONTACT EMAIL]**. We reply within 5 business days.
 
 To help us help you faster, include your iPhone or iPad model, your iOS version and the app version (shown in Settings › System information inside Project Dark).
 
