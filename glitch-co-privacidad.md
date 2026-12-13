@@ -75,7 +75,7 @@ Si esta política cambia, publicaremos la nueva versión en esta página con su 
 
 ## Contacto
 
-Marcos del Castillo Camacho · [CORREO DE CONTACTO]
+Marcos del Castillo Camacho · [support@glitchco.app](mailto:support@glitchco.app)
 
 ---
 
@@ -149,4 +149,4 @@ If this policy changes, we will publish the new version on this page with its da
 
 ## Contact
 
-Marcos del Castillo Camacho · [CONTACT EMAIL]
+Marcos del Castillo Camacho · [support@glitchco.app](mailto:support@glitchco.app)
