@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'es' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ page.title | default: site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta name="theme-color" content="#05070F">
+  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:image" content="https://glitchco.app/assets/icono.png">
+  <meta property="og:url" content="https://glitchco.app{{ page.url }}">
+  {% if page.url == "/" or page.url == "/en/" %}
+  <link rel="alternate" hreflang="es" href="https://glitchco.app/">
+  <link rel="alternate" hreflang="en" href="https://glitchco.app/en/">
+  <link rel="alternate" hreflang="x-default" href="https://glitchco.app/en/">
+  {% endif %}
+  <link rel="icon" type="image/png" href="/assets/icono.png">
+  <link rel="apple-touch-icon" href="/assets/icono.png">
+  <link rel="stylesheet" href="/assets/estilo.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      {% if page.lang == "en" %}
+      <a class="brand" href="/en/" aria-label="Glitch &amp; Co, home">
+      {% else %}
+      <a class="brand" href="/" aria-label="Glitch &amp; Co, inicio">
+      {% endif %}
+        <img src="/assets/icono.png" alt="" width="36" height="36">
+        Glitch &amp; Co
+      </a>
+      {% if page.lang == "en" %}
+      <nav aria-label="Sections">
+        <a class="section" href="/en/#games">Games</a>
+        <a class="section" href="/en/#rooms">Rooms</a>
+        <a class="section" href="/glitch-co-soporte.html">Support</a>
+        <a href="/" lang="es" hreflang="es">Español</a>
+      </nav>
+      {% else %}
+      <nav aria-label="Secciones">
+        <a class="section" href="/#juegos">Juegos</a>
+        <a class="section" href="/#salas">Salas</a>
+        <a class="section" href="/glitch-co-soporte.html">Soporte</a>
+        <a href="/en/" lang="en" hreflang="en">English</a>
+      </nav>
+      {% endif %}
+    </div>
+  </header>
+
+  {% if page.layout_style == "doc" %}
+  <main class="doc">
+{{ content }}
+  </main>
+  {% else %}
+  <main>
+{{ content }}
+  </main>
+  {% endif %}
+
+  <footer>
+    <div class="wrap">
+      <div class="studio">
+        <img src="/assets/wolfbeam.png" alt="Wolfbeam" width="300" height="274">
+        <span>© 2026 Marcos del Castillo Camacho</span>
+      </div>
+      {% if page.lang == "en" %}
+      <nav aria-label="Information">
+        <a href="/glitch-co-soporte.html">Support</a>
+        &nbsp;·&nbsp;
+        <a href="/glitch-co-privacidad.html">Privacy</a>
+      </nav>
+      {% else %}
+      <nav aria-label="Información">
+        <a href="/glitch-co-soporte.html">Soporte</a>
+        &nbsp;·&nbsp;
+        <a href="/glitch-co-privacidad.html">Privacidad</a>
+      </nav>
+      {% endif %}
+    </div>
+  </footer>
+</body>
+</html>

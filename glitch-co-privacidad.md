@@ -1,10 +1,13 @@
 ---
+layout: default
+layout_style: doc
 title: Glitch & Co · Privacidad / Privacy
+description: Qué datos usa Glitch & Co, dónde se guardan y con quién se comparten.
 ---
 
 # Política de privacidad de Glitch & Co
 
-Última actualización: 5 de diciembre de 2026
+Última actualización: 13 de diciembre de 2026
 
 Glitch & Co es un juego para iPhone e iPad desarrollado por Marcos del Castillo Camacho. Esta política explica qué datos usa la app, dónde se guardan y con quién se comparten.
 
@@ -54,9 +57,9 @@ La app puede ofrecer anuncios con recompensa (por ejemplo, para desbloquear un c
 
 - Si permites el seguimiento, Google puede usar el identificador de publicidad del dispositivo para mostrar anuncios más relevantes.
 - Si no lo permites, los anuncios funcionan igual, pero sin ese identificador.
-- En el Espacio Económico Europeo, el Reino Unido y Suiza se te pedirá además tu consentimiento antes de mostrar anuncios personalizados.
+- En el Espacio Económico Europeo, el Reino Unido y Suiza se te pedirá además tu consentimiento antes de mostrar anuncios personalizados. Puedes revisarlo o cambiarlo cuando quieras en la app, en Ajustes › Ayuda y privacidad › Privacidad de los anuncios.
 
-Puedes cambiar tu decisión en Ajustes de iOS › Privacidad y seguridad › Rastreo. El tratamiento de estos datos lo rige la [Política de privacidad de Google](https://policies.google.com/privacy) y lo que Google explica sobre [cómo usa la información de las apps que usan sus servicios](https://policies.google.com/technologies/partner-sites).
+Puedes cambiar tu decisión sobre el seguimiento en Ajustes de iOS › Privacidad y seguridad › Rastreo. El tratamiento de estos datos lo rige la [Política de privacidad de Google](https://policies.google.com/privacy) y lo que Google explica sobre [cómo usa la información de las apps que usan sus servicios](https://policies.google.com/technologies/partner-sites).
 
 ## Menores
 
@@ -78,7 +81,7 @@ Marcos del Castillo Camacho · [CORREO DE CONTACTO]
 
 # Glitch & Co Privacy Policy
 
-Last updated: December 5, 2026
+Last updated: December 13, 2026
 
 Glitch & Co is a game for iPhone and iPad developed by Marcos del Castillo Camacho. This policy explains what data the app uses, where it is stored and who it is shared with.
 
@@ -128,9 +131,9 @@ The app may offer rewarded ads (for example, to unlock a cosmetic or a hint). Th
 
 - If you allow tracking, Google may use the device's advertising identifier to show more relevant ads.
 - If you don't, ads work the same, without that identifier.
-- In the European Economic Area, the United Kingdom and Switzerland you will also be asked for consent before personalized ads are shown.
+- In the European Economic Area, the United Kingdom and Switzerland you will also be asked for consent before personalized ads are shown. You can review or change it at any time in the app, under Settings › Help and privacy › Ad privacy.
 
-You can change your choice in iOS Settings › Privacy & Security › Tracking. This data is governed by [Google's Privacy Policy](https://policies.google.com/privacy) and Google's explanation of [how it uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+You can change your tracking choice in iOS Settings › Privacy & Security › Tracking. This data is governed by [Google's Privacy Policy](https://policies.google.com/privacy) and Google's explanation of [how it uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 ## Children
 

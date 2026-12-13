@@ -1,5 +1,8 @@
 ---
+layout: default
+layout_style: doc
 title: Glitch & Co · Soporte / Support
+description: Ayuda, preguntas frecuentes y contacto de Glitch & Co.
 ---
 
 # Soporte de Glitch & Co
@@ -26,7 +29,7 @@ Son opcionales. Ver uno desbloquea un cosmético durante un tiempo o te da una p
 El anfitrión decide quién entra en su sala y puede echar a cualquiera desde Info de la sala, tocando su nombre; quien sale expulsado no puede volver mientras la sala siga abierta. Los mensajes que pueden contener lenguaje ofensivo aparecen ocultos hasta que tocas para verlos. Si no quieres saber nada más de alguien, toca su nombre en Info de la sala y elige Bloquear: dejas de ver sus mensajes y sus salas, y sus solicitudes para entrar en las tuyas se rechazan solas. Puedes desbloquearlo en Ajustes › Usuarios bloqueados. También puedes salir de la sala en cualquier momento desde Info de la sala. Si quieres contarnos lo ocurrido, escríbenos al correo de arriba.
 
 **¿Qué datos guardáis de mí?**
-Ninguno en servidores. Lo explicamos en la [Política de privacidad](https://markos92i.github.io/glitch-co-privacidad.html).
+Ninguno en servidores. Lo explicamos en la [Política de privacidad](glitch-co-privacidad.html).
 
 ---
 
@@ -54,4 +57,4 @@ They are optional. Watching one unlocks a cosmetic for a while or gives you a Su
 The host decides who joins their room and can remove anyone from Room info by tapping their name; a removed player can't come back while the room stays open. Messages that may contain offensive language stay hidden until you tap to show them. If you don't want to hear from someone again, tap their name in Room info and choose Block: you stop seeing their messages and their rooms, and their requests to join yours are turned down automatically. You can unblock them in Settings › Blocked users. You can also leave a room at any time from Room info. If you want to tell us what happened, email us at the address above.
 
 **What data do you keep about me?**
-None on servers. See the [Privacy Policy](https://markos92i.github.io/glitch-co-privacidad.html).
+None on servers. See the [Privacy Policy](glitch-co-privacidad.html).
