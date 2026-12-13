@@ -1,12 +1,12 @@
 ---
-title: Project Dark · Privacidad / Privacy
+title: Glitch & Co · Privacidad / Privacy
 ---
 
-# Política de privacidad de Project Dark
+# Política de privacidad de Glitch & Co
 
 Última actualización: 5 de diciembre de 2026
 
-Project Dark es un juego para iPhone e iPad desarrollado por Marcos del Castillo Camacho. Esta política explica qué datos usa la app, dónde se guardan y con quién se comparten.
+Glitch & Co es un juego para iPhone e iPad desarrollado por Marcos del Castillo Camacho. Esta política explica qué datos usa la app, dónde se guardan y con quién se comparten.
 
 ## Resumen
 
@@ -30,7 +30,7 @@ Estos datos no se envían al desarrollador ni a ningún servidor. Si borras la a
 
 Las salas y las partidas multijugador funcionan solo con dispositivos que están cerca de ti, mediante la red local y la conexión Wi‑Fi directa entre dispositivos. No pasan por internet ni por servidores del desarrollador.
 
-- Cualquier dispositivo cercano con Project Dark puede ver el nombre de las salas abiertas, que incluye tu nombre de jugador.
+- Cualquier dispositivo cercano con Glitch & Co puede ver el nombre de las salas abiertas, que incluye tu nombre de jugador.
 - Al entrar en una sala, sus miembros reciben tu nombre de jugador, tu avatar o foto de perfil y tu identificador de dispositivo.
 - Los mensajes, fotos y vídeos que envías en el chat, y tus jugadas, llegan solo a los miembros de esa sala. Para entrar en una sala, su anfitrión tiene que aceptar la solicitud.
 - La conexión entre dispositivos va cifrada.
@@ -60,7 +60,7 @@ Puedes cambiar tu decisión en Ajustes de iOS › Privacidad y seguridad › Ras
 
 ## Menores
 
-Project Dark no está dirigida a menores de 13 años y no recoge a sabiendas datos de menores.
+Glitch & Co no está dirigida a menores de 13 años y no recoge a sabiendas datos de menores.
 
 ## Tus derechos y cómo borrar tus datos
 
@@ -76,11 +76,11 @@ Marcos del Castillo Camacho · [CORREO DE CONTACTO]
 
 ---
 
-# Project Dark Privacy Policy
+# Glitch & Co Privacy Policy
 
 Last updated: December 5, 2026
 
-Project Dark is a game for iPhone and iPad developed by Marcos del Castillo Camacho. This policy explains what data the app uses, where it is stored and who it is shared with.
+Glitch & Co is a game for iPhone and iPad developed by Marcos del Castillo Camacho. This policy explains what data the app uses, where it is stored and who it is shared with.
 
 ## Summary
 
@@ -104,7 +104,7 @@ This data is never sent to the developer or to any server. Deleting the app remo
 
 Rooms and multiplayer games only work with devices near you, over the local network and direct Wi‑Fi between devices. They never go through the internet or through the developer's servers.
 
-- Any nearby device running Project Dark can see the names of open rooms, which include your player name.
+- Any nearby device running Glitch & Co can see the names of open rooms, which include your player name.
 - When you join a room, its members receive your player name, your avatar or profile photo and your device identifier.
 - The messages, photos and videos you send in the chat, and your moves, only reach the members of that room. To join a room, its host must accept the request.
 - Connections between devices are encrypted.
@@ -134,7 +134,7 @@ You can change your choice in iOS Settings › Privacy & Security › Tracking. 
 
 ## Children
 
-Project Dark is not directed at children under 13 and does not knowingly collect data from children.
+Glitch & Co is not directed at children under 13 and does not knowingly collect data from children.
 
 ## Your rights and deleting your data
 
