@@ -17,7 +17,7 @@
   {% endif %}
   <link rel="icon" type="image/png" href="/assets/icono.png">
   <link rel="apple-touch-icon" href="/assets/icono.png">
-  <link rel="stylesheet" href="/assets/estilo.css">
+  <link rel="stylesheet" href="/assets/estilo.css?v={{ site.github.build_revision }}">
 </head>
 <body>
   <header>
@@ -76,6 +76,11 @@
         &nbsp;·&nbsp;
         <a href="/glitch-co-privacidad.html">Privacidad</a>
       </nav>
+      {% endif %}
+      {% if page.lang == "en" %}
+      <p class="legal">iPhone, iPad and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+      {% else %}
+      <p class="legal">iPhone, iPad y App Store son marcas de Apple Inc., registradas en EE. UU. y otros países.</p>
       {% endif %}
     </div>
   </footer>
