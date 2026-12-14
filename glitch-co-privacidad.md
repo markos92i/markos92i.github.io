@@ -14,7 +14,7 @@ Glitch & Co es un juego para iPhone e iPad desarrollado por Marcos del Castillo 
 ## Resumen
 
 - No hay cuentas ni registro.
-- No tenemos servidores: el desarrollador no recibe tus partidas, tu perfil ni tus mensajes.
+- No tenemos servidores: el desarrollador no recibe tus partidas, tu perfil ni tus mensajes, salvo lo que tú decidas enviarnos por correo, como una denuncia.
 - Tus datos se guardan en tu dispositivo.
 - Cuando juegas o chateas con jugadores cercanos, la información viaja directamente entre los dispositivos.
 - Los anuncios son opcionales y los sirve Google AdMob; solo se muestran cuando eliges ver uno.
@@ -38,6 +38,7 @@ Las salas y las partidas multijugador funcionan solo con dispositivos que están
 - Los mensajes, fotos y vídeos que envías en el chat, y tus jugadas, llegan solo a los miembros de esa sala. Para entrar en una sala, su anfitrión tiene que aceptar la solicitud.
 - La conexión entre dispositivos va cifrada.
 - Los mensajes no se guardan de forma permanente. Las fotos y archivos recibidos se guardan temporalmente en la memoria caché de la app, que el sistema puede vaciar.
+- Si denuncias a alguien, se abre un correo dirigido a nosotros con su nombre de jugador, su identificador de dispositivo, el nombre de la sala y, si denuncias un mensaje, su texto. Solo nos llega si decides enviarlo, y lo usamos únicamente para revisar la denuncia.
 
 Lo que compartes con otros jugadores queda en sus dispositivos y escapa a nuestro control. Comparte solo lo que te parezca bien.
 
@@ -88,7 +89,7 @@ Glitch & Co is a game for iPhone and iPad developed by Marcos del Castillo Camac
 ## Summary
 
 - There are no accounts or sign-up.
-- We run no servers: the developer never receives your games, your profile or your messages.
+- We run no servers: the developer never receives your games, your profile or your messages, except what you choose to email us, such as a report.
 - Your data is stored on your device.
 - When you play or chat with nearby players, information travels directly between devices.
 - Ads are optional and served by Google AdMob; they only appear when you choose to watch one.
@@ -112,6 +113,7 @@ Rooms and multiplayer games only work with devices near you, over the local netw
 - The messages, photos and videos you send in the chat, and your moves, only reach the members of that room. To join a room, its host must accept the request.
 - Connections between devices are encrypted.
 - Messages are not stored permanently. Received photos and files are kept temporarily in the app's cache, which the system may clear.
+- If you report someone, an email addressed to us opens with their player name, their device identifier, the room name and, if you report a message, its text. It only reaches us if you choose to send it, and we use it only to review the report.
 
 Whatever you share with other players stays on their devices and is outside our control. Only share what you are comfortable with.
 
