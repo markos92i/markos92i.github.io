@@ -38,7 +38,7 @@ body::before {
 img { display: block; max-width: 100%; height: auto; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
-a:focus-visible, .button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
 
 .wrap { width: min(1120px, 100% - 48px); margin-inline: auto; }
 
@@ -59,14 +59,7 @@ nav a:hover { color: var(--text); text-decoration: none; }
 h1 { margin: 0; font-size: clamp(40px, 6vw, 68px); line-height: 1.04; letter-spacing: -0.025em; font-weight: 800; }
 .lead { margin: 20px 0 0; max-width: 34ch; color: var(--secondary); font-size: clamp(18px, 2vw, 21px); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 32px; }
-.button {
-  display: inline-flex; align-items: center; gap: 10px;
-  padding: 14px 24px; border-radius: 999px;
-  background: var(--text); color: var(--night);
-  font-weight: 600; font-size: 17px;
-}
-.button[aria-disabled="true"] { cursor: default; }
-.button svg { width: 20px; height: 20px; }
+.badge { display: inline-block; }
 .note { color: var(--tertiary); font-size: 15px; }
 
 /* Apple's iPhone 18 Pro bezel over each screenshot; its screen opening is 1206 × 2622 at (72, 69) in a 1350 × 2760 image.
